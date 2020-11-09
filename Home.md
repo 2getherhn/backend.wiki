@@ -25,7 +25,7 @@ Esta wiki esta pensada para proveer un contexto de que necesitamos crear y como 
 ## Interesado en ayudar?
 
 
-## Onboarding
+## [Onboarding](https://github.com/ayuda-app/backend/wiki/Onboarding)
 
 ## Tecnologías candidatas
 ###    Backend
