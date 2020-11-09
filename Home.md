@@ -1,0 +1,37 @@
+# Ayuda app
+
+Esta wiki esta pensada para proveer un contexto de que necesitamos crear y como puede colaborar
+
+###Medios de colaboracion:
+* Github issues 
+
+
+## Fin:
+### Tener una solución de logística que permita coordinar solicitudes y entregas de ayuda para albergues, centros de acopio y voluntarios
+
+
+# Que necesitamos?
+
+1. Administracion Usuarios
+2. Administracion de albergues
+3. Requerimientos de insumos
+4. Notificaciones
+
+## Recursos
+   slack?
+
+## Interesado en ayudar?
+
+
+## Onboarding
+
+## Tecnologías candidatas
+###    Backend
+*      Python (Django/Flask)
+*      Golang
+*      NodeJS
+###    Frontend
+*      React(Js)
+*      VueJs
+###   Mobile
+*      Flutter (Dart)
