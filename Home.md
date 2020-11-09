@@ -20,6 +20,7 @@ Esta wiki esta pensada para proveer un contexto de que necesitamos crear y como 
 ## Recursos
 
    * [Schemas](https://github.com/ayuda-app/backend/wiki/Schemas)
+   * [Diseños](https://github.com/ayuda-app/backend/wiki/Dise%C3%B1os) 
    * slack?
 
 ## Interesado en ayudar?
