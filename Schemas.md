@@ -56,9 +56,17 @@
 	
 
 ## Requisitions:
+* id: uuid
 * shelter_id:uuid,
 * shipping:bool
 * all_terrain_vehicle_required:bool
+
+# Requisition items:
+* requisition_id:uuid
+* supply_ud: uuid
+* desired_qty: int
+* provided_qty: int 
+
 
 ## requisition_trail:
 * requisition_id:
