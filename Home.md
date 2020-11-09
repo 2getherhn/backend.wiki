@@ -18,6 +18,8 @@ Esta wiki esta pensada para proveer un contexto de que necesitamos crear y como 
 4. Notificaciones
 
 ## Recursos
+
+   [Schemas](https://github.com/ayuda-app/backend/wiki/Schemas)
    slack?
 
 ## Interesado en ayudar?
