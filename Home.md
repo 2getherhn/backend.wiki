@@ -2,7 +2,7 @@
 
 Esta wiki esta pensada para proveer un contexto de que necesitamos crear y como puede colaborar
 
-###Medios de colaboracion:
+### Medios de colaboracion:
 * Github issues 
 
 
