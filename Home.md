@@ -1,4 +1,4 @@
-# Ayuda app
+# 2Gether app
 
 Esta wiki esta pensada para proveer un contexto de que necesitamos crear y como puede colaborar
 
